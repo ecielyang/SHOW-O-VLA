@@ -11,7 +11,6 @@ Transform continuous action spaces into discrete, learnable representations:
 - **Input Range**: Continuous values in [-1, 1]
 - **Output**: N discrete integer tokens ∈ [0, 255]
 - **Method**: Direct tokenization using ShowO's numerical token scheme
-- **Benefits**: Enables efficient discrete optimization and seamless integration with language model architectures
 
 ### 2. Mixed-Modality Prompting
 
